@@ -201,11 +201,11 @@ Expo + Next.js + Supabase モノレポ。認可をDBに寄せた **ゼロトラ�
 設計判断の「なぜ」を、実装に踏み込んで言語化しています。
 
 <!-- BLOG-POST-LIST:START -->
+- [Supabase のビューで RLS が効かない理由と直し方 — Security Definer View 警告、ビュー経由の書き込み、再作成の落とし穴](https://tomodahinata.com/blog/supabase-view-rls-bypass-security-invoker-guide)
 - [Supabase のマイグレーション PR で権限が広がる9パターン — GRANT と RLS のレビューを実 PostgreSQL で測る](https://tomodahinata.com/blog/supabase-rls-migration-pr-access-widening)
 - [SaaSの法人顧客からセキュリティチェックシートを求められたら：技術項目に根拠を添えて答える方法](https://tomodahinata.com/blog/saas-security-check-sheet-vendor-answer-guide)
 - [BluetoothとWi-Fiの違い｜OSI参照モデル・TCP/IP・HTTP・FTP・BLEの仕組み](https://tomodahinata.com/blog/bluetooth-vs-wifi-osi-tcp-ip-http-ftp-guide)
 - [CPU・GPU・TPUの違いと選び方 — シストリックアレイ・メモリ帯域・1Mトークン原価で比べる](https://tomodahinata.com/blog/cpu-gpu-tpu-comparison-ai-workload-tco-selection-guide)
-- [CPUとGPUは何が違うのか — パイプライン・アウトオブオーダー実行・SIMT・Rooflineを数式と実測で読み解く](https://tomodahinata.com/blog/cpu-vs-gpu-architecture-pipeline-simt-roofline-explained)
 <!-- BLOG-POST-LIST:END -->
 
 📚 すべての記事 → **[tomodahinata.com/blog](https://tomodahinata.com/blog)** ／ [Zenn](https://zenn.dev/tomodahinata) ／ [note](https://note.com/tomodahinata)
